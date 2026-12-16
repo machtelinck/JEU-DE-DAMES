@@ -1,5 +1,5 @@
-/* Palette partagée : vert sapin, ivoire et cuivre. Les visionneuses gardent leurs propres couleurs. */
-:root{color-scheme:light;--d-paper:#f4efe4;--d-card:#fffaf0;--d-faint:#eee5d5;--d-ink:#202a24;--d-muted:#536056;--d-green:#193c32;--d-deep:#102d25;--d-link:#235344;--d-copper:#894826;--d-gold:#e5b97a;--d-border:#cfc3af;--d-shadow:0 12px 30px rgba(37,34,25,.08)}
+/* Palette partagée : beige et brun caramel des cases Turbo Dambase, avec des accents terre cuite. Les visionneuses gardent leurs propres couleurs. */
+:root{color-scheme:light;--d-paper:#faf0df;--d-card:#fffaf1;--d-faint:#f2dfba;--d-ink:#352117;--d-muted:#664636;--d-green:#923b25;--d-deep:#74311d;--d-link:#87371f;--d-copper:#922e1c;--d-gold:#ffdd8f;--d-border:#d6b384;--d-shadow:0 12px 30px rgba(37,34,25,.08)}
 body.dames{background:var(--d-paper);color:var(--d-ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
 .dames :focus-visible{outline:3px solid var(--d-copper);outline-offset:3px}
 .dames a{color:var(--d-link);text-underline-offset:.2em}
@@ -7,11 +7,11 @@ body.dames{background:var(--d-paper);color:var(--d-ink);font-family:system-ui,-a
 .dames .masthead,.dames--wattrelos header,.dames--reading header,.dames--bases header,.dames--viewer header{background:var(--d-deep);color:var(--d-card);border:1px solid var(--d-deep);border-radius:16px;padding:clamp(1.2rem,4vw,2.1rem)}
 .dames :is(.masthead,header) a{color:var(--d-gold)}
 .dames :is(.masthead,header) a:focus-visible{outline-color:var(--d-gold)}
-.dames :is(.masthead,header) :is(.subtitle,p){color:#dfebdf}
+.dames :is(.masthead,header) :is(.subtitle,p){color:#fff1d2}
 .dames--wattrelos{--bg:var(--d-paper);--card:var(--d-card);--border:var(--d-border);--text:var(--d-ink);--muted:var(--d-muted);--shadow:var(--d-shadow)}
 .dames--wattrelos .item{background:var(--d-faint);border-color:var(--d-border)}
 .dames--wattrelos .btn,.dames--wattrelos .btn.primary,.dames--viewer .btn{background:var(--d-green);border-color:var(--d-green);color:var(--d-card)}
-.dames--wattrelos .btn:hover,.dames--wattrelos .btn.primary:hover,.dames--viewer .btn:hover{background:#285247;border-color:#285247}
+.dames--wattrelos .btn:hover,.dames--wattrelos .btn.primary:hover,.dames--viewer .btn:hover{background:#762e1d;border-color:#762e1d}
 .dames--reading{--border:var(--d-border);--muted:var(--d-muted);--bg:var(--d-paper);--card:var(--d-card);--ink:var(--d-ink);--accent:var(--d-copper)}
 .dames--reading :is(strong,em,blockquote,blockquote em){color:var(--d-ink)}
 .dames--reading :is(blockquote,code){background:var(--d-faint)}
@@ -19,7 +19,7 @@ body.dames{background:var(--d-paper);color:var(--d-ink);font-family:system-ui,-a
 .dames--bases{--fg:var(--d-ink);--muted:var(--d-muted);--link:var(--d-link);--bg:var(--d-paper);--card:var(--d-card);--shadow:var(--d-shadow)}
 .dames--bases header p{margin-bottom:0}
 .dames--bases .section{border:1px solid var(--d-border)}
-.dames--bases li a{text-decoration:underline;text-decoration-color:#8f9e94}
+.dames--bases li a{text-decoration:underline;text-decoration-color:#af7656}
 .dames--study{margin:0;padding:clamp(1rem,3vw,2rem);line-height:1.55}
 .dames--study iframe{display:block;margin:1.25rem auto;background:var(--d-card);outline:1px solid var(--d-border);border-radius:10px}
 .dames--study .masthead{max-width:75rem;margin-inline:auto}
@@ -36,14 +36,23 @@ body.dames{background:var(--d-paper);color:var(--d-ink);font-family:system-ui,-a
 .dames--home .kicker{color:var(--d-gold);text-transform:uppercase;letter-spacing:.13em;font-weight:700;font-size:.74rem;margin:0 0 .65rem}
 .dames--home h1{font-size:clamp(2.35rem,7vw,5.25rem);line-height:1.01;margin:0 0 .85rem;letter-spacing:-.03em}
 .dames--home .masthead p:last-child{max-width:46ch;margin-bottom:0}
-.dames--home .motif{display:block;width:100%;height:auto;border-radius:11%;border:1px solid #e5b97a66;box-shadow:0 12px 25px #061b1570}
+.dames--home .motif{display:block;width:100%;height:auto;border-radius:11%;border:1px solid #f5cb8766;box-shadow:0 12px 25px #481c133f}
 .dames--home section{margin-top:2rem}
 .dames--home section h2{margin:0 0 .85rem;font-size:clamp(1.55rem,4vw,2rem)}
 .dames--home .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.9rem;list-style:none;padding:0;margin:0}
 .dames--home .tiles a{display:flex;flex-direction:column;justify-content:center;min-height:100%;padding:1.15rem 1.25rem;background:var(--d-card);border:1px solid var(--d-border);border-radius:13px;text-decoration:none;box-shadow:0 3px 9px #302c1909}
-.dames--home .tiles a:hover{border-color:var(--d-copper);background:#fff5e3}
+.dames--home .tiles a:hover{border-color:var(--d-copper);background:#ffedcd}
 .dames--home .tiles span{color:var(--d-muted);margin-top:.25rem;font-size:.93rem}
 .dames--home .tiles strong{font-size:1.07rem}
 .dames--home .tiles strong::after{content:" →";color:var(--d-copper)}
 .dames--home footer{margin:2rem 0 .5rem;padding-top:1rem;border-top:1px solid var(--d-border);color:var(--d-muted);font-size:.875rem}
 @media(max-width:520px){.dames--home .masthead{grid-template-columns:1fr}.dames--home .motif{width:5.5rem}.dames--wattrelos .item{flex-wrap:wrap}}
+
+/* Couleurs moyennes des textures, sans reprendre les images du lecteur. */
+.dames--home .motif #cases rect{fill:#e6d5b8}
+.dames--home .motif #cases path{fill:#c79c69}
+.dames--home .motif > g:first-of-type{fill:#3a261c;stroke:#ffe3a2}
+.dames--home .motif > g:last-of-type{fill:#fff0c8;stroke:#7d492a}
+.dames--home .masthead{background:linear-gradient(112deg,#713019,#973e23)}
+.dames--home .tiles a{border-top:3px solid #c79c69}
+.dames--home .tiles a:hover{border-top-color:#922e1c}
