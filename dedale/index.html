@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c33">
+  <title>Dédale de pions · Kevin Machtelinck</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; min-height: 100svh; display: flex; flex-direction: column; background: #f7f1e4; color: #183c33; font: 1rem/1.5 system-ui,sans-serif }
+    header, main, footer { width: min(1120px,88%); margin: auto }
+    header, footer { padding: 1.4rem 0 }
+    header { border-bottom: 1px solid #c8c3ad }
+    footer { border-top: 1px solid #c8c3ad; font-size: .9rem }
+    a { color: inherit; text-underline-offset: .3em }
+    main { flex: 1; display: grid; grid-template-columns: 1.4fr 1fr; align-items: center; gap: 5vw; padding: 4rem 0 }
+    h1 { margin: .25em 0; font: 500 clamp(4rem,9vw,8rem)/.95 Georgia,serif; letter-spacing: -.055em }
+    em { color: #873e25 }
+    p { margin: 0 }
+    .label { font-size: .76rem; letter-spacing: .15em; font-weight: 700; text-transform: uppercase }
+    svg { width: 100%; max-width: 430px; display: block }
+    @media(max-width: 680px) {
+      main { grid-template-columns: 1fr; padding: 2rem 0; gap: 2.2rem }
+      h1 { font-size: clamp(3rem,15vw,6rem) }
+      svg { max-width: 265px; justify-self: center }
+    }
+  </style>
+</head>
+<body>
+  <header><a href="../">← Jeu de dames international</a></header>
+  <main>
+    <div>
+      <p class="label">Kevin Machtelinck</p>
+      <h1>Dédale<br><em>de pions</em></h1>
+      <p>Livre interactif en préparation.</p>
+    </div>
+    <svg viewBox="0 0 400 400" aria-hidden="true">
+      <defs>
+        <pattern id="board" width="80" height="80" patternUnits="userSpaceOnUse">
+          <rect width="80" height="80" fill="#eee0bf"/>
+          <path fill="#183c33" d="M40 0h40v40H40zM0 40h40v40H0z"/>
+        </pattern>
+      </defs>
+      <rect width="400" height="400" fill="url(#board)"/>
+      <path d="M100 380 60 340 140 260 180 300 300 180 220 100 140 180 180 220 220 180 M300 180 380 100 340 60 380 20" fill="none" stroke="#e29b56" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="220" cy="180" r="17" fill="#9e462b" stroke="#fff1d5" stroke-width="2"/>
+      <circle cx="220" cy="180" r="11" fill="none" stroke="#fff1d5"/>
+    </svg>
+  </main>
+  <footer>Jeu de dames international · 100 cases</footer>
+</body>
+</html>
