@@ -1,0 +1,27 @@
+services:
+  dedale:
+    image: nginxinc/nginx-unprivileged:stable-alpine
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=24m,mode=1777
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+    entrypoint: ["nginx", "-c", "/etc/nginx/site.conf", "-g", "daemon off;"]
+    volumes:
+      - ./public:/srv/site:ro
+      - ./site.conf:/etc/nginx/site.conf:ro
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:8080/ | grep -q 'Livre interactif'"]
+      interval: 10s
+      timeout: 4s
+      retries: 3
+      start_period: 4s
+    labels:
+      traefik.enable: "true"
+      traefik.http.routers.dedale.rule: "Host(`kmacht.io`) || Host(`www.kmacht.io`)"
+      traefik.http.routers.dedale.entrypoints: websecure
+      traefik.http.routers.dedale.tls.certresolver: letsencrypt
+      traefik.http.services.dedale.loadbalancer.server.port: "8080"
+
